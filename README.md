@@ -7,7 +7,7 @@
   </a>
 </p>
 
-### What im building right now
+### What im building right noww
 
 - SME Health Indicator and Evaluator for Loan Decision (SHIELD) that utilises Random Forest with SHapley Additive exPlanation (SHAP) translated with LLM for interpretability
   
