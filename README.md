@@ -9,7 +9,7 @@
 
 ### What im building right now
 
-- SME Health Indicator and Evaluator for Loan Decision (SHIELD) that utilises Random Forest with SHapley Additive exPlanation (SHAP) translated with LLM for interpretability
+- Small and Medium Enterprise (SME) Health Indicator and Evaluator for Loan Decision (SHIELD) that utilises Random Forest with SHapley Additive exPlanation (SHAP) translated with LLM for interpretability
   
 ### stats, because why not right ^^
 
